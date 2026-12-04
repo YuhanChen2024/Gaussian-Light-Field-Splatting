@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✨ Gaussian Light Field Splatting (GLFS)
+# 🔥🔥✨ Gaussian Light Field Splatting (GLFS) ✨🔥🔥
 
 ### A Physical Prior-Driven Vision Transformer for Low-Light Image Enhancement
 
