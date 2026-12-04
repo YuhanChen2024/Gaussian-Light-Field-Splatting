@@ -1,4 +1,3 @@
-<!-- Official GLFS project README. Image paths are relative to the repository root. -->
 <div align="center">
 
 # ✨ Gaussian Light Field Splatting (GLFS)
